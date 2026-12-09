@@ -1,3 +1,8 @@
 Hoy he aprendido como era para comprobar si mi usuario y correo estaban bien configurados.
 Al usar un git config --list, tambien he creado un repositorio en GitHub y lo he 
-conectado a mi repositorio local.
+conectado a mi repositorio local. Tambien hay otras cosas como tener que hacer varios
+commits a varios archivos individualmente con los nombres de los dias de la semana. Cada 
+uno debe de tener un contenido diferente sin tener la misma informacion en dos archivos.
+Ademas, tambien deberemos de hacerle obviamente un git add diferente a cado uno ya 
+poniendo el nombre del archivo o un git add . asi podriamos terminar esta parte del
+trabajo aunque para la siguiente parte tendremos que modificar un txt anterior.
