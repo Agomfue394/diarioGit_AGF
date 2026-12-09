@@ -1,1 +1,3 @@
-Hoy he aprendido como era para comprobar si mi usuario y correo estaban bien configurados
+Hoy he aprendido como era para comprobar si mi usuario y correo estaban bien configurados.
+Al usar un git config --list, tambien he creado un repositorio en GitHub y lo he 
+conectado a mi repositorio local.
